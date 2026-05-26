@@ -14,6 +14,7 @@ A collection of Python scripts built while learning the Anthropic Claude API.
 - **vision_test.py** - encodes image of math problem, shares with Claude, and then asks Claude to analyze and solve the problem
 - **problem_chain.py** - full multi-step prompt chain that queries SQL, encodes an image, generates further practice problems and writes to sessions in SQL
 - **tool_use_test.py** - requests and writes info to and from SQL DB using Claude API
+- **rag_pipeline.py** - references math textbook via RAG and injects relevant context into Claude prompt
 
 ## Setup
 
@@ -39,3 +40,7 @@ python script_name.py
 - Tool use and dispatcher pattern
 - SQLite session logging via Claude tool calls
 - Student-aware pipeline with dynamic output files
+- Text extraction from PDF using pypdf
+- Vector embeddings using Voyage AI
+- Cosine similarity search
+- RAG pipeline connecting retrieval to Claude generation
