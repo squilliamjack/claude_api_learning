@@ -1,0 +1,6 @@
+anthropic
+python-dotenv
+requests
+pypdf
+voyageai
+numpy
